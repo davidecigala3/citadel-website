@@ -46,12 +46,11 @@ The author was responsible for:
 Artificial Intelligence tools were used as support throughout the development process.
 
 In particular, AI supported:
-- Writing and developing HTML, CSS and JavaScript code.
 - Generating and refining visual assets and product images.
 - Reviewing and improving existing code.
 - Identifying errors and suggesting corrections.
 - Testing and checking website functionality.
-- Refining the overall presentation and consistency of the project.
+- Reviewing the overall presentation and consistency of the project.
 
 The author retained responsibility for the project's concept, creative direction, design choices, customization, final implementation decisions and review of the final result.
 
